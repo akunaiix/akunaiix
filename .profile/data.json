@@ -1,23 +1,10 @@
 {
- "key": "f5923657",
+ "key": "e92ab3d1",
  "stars": 0,
- "contributions": 6,
- "repos": 3,
+ "contributions": 4,
+ "repos": 1,
  "followers": 0,
- "languages": [
-  [
-   "C",
-   672543
-  ],
-  [
-   "Python",
-   13560
-  ],
-  [
-   "Meson",
-   6812
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -95,7 +82,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 0,
     "day": 29,
     "today": false
    },
@@ -121,24 +108,6 @@
  },
  "pins": [],
  "all": [
-  {
-   "name": "neuswc-oppy",
-   "url": "https://github.com/akunaiix/neuswc-oppy",
-   "text": "Small Wayland compositor library (neuswc fork) with compositor-side wallpapers and a plain make build",
-   "fork": false,
-   "stars": 0,
-   "language": "C",
-   "topics": []
-  },
-  {
-   "name": "oppy",
-   "url": "https://github.com/akunaiix/oppy",
-   "text": "minimal keyboard-driven floating Wayland compositor (tohu fork): wallpapers, hevel cursors, floaty windows, plain make",
-   "fork": false,
-   "stars": 0,
-   "language": "C",
-   "topics": []
-  },
   {
    "name": "akunaiix",
    "url": "https://github.com/akunaiix/akunaiix",
